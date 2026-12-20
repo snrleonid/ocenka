@@ -1,0 +1,27 @@
+[Unit]
+Description=Ocenka FastAPI
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=ocenka
+Group=ocenka
+WorkingDirectory=/opt/ocenka
+EnvironmentFile=/etc/ocenka.env
+Environment=LEAD_DB=/var/lib/ocenka/leads.sqlite3
+Environment=PYTHONDONTWRITEBYTECODE=1
+StateDirectory=ocenka
+StateDirectoryMode=0700
+UMask=0077
+ExecStart=/opt/ocenka/.venv/bin/uvicorn server:app --host 127.0.0.1 --port 8000 --workers 1 --proxy-headers --forwarded-allow-ips=127.0.0.1 --no-access-log
+Restart=on-failure
+RestartSec=4
+TimeoutStopSec=60
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

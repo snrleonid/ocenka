@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Независимый оценщик — оценка недвижимости и кадастровые работы в Московской области и по России</title>
+<meta name="description" content="Оценка квартир, домов и участков для суда, сделки, ипотеки и нотариуса. Межевание и технические планы. Выезд по Подмосковью, дистанционная оценка по России.">
+<meta name="theme-color" content="#0a0c10">
+<link rel="icon" href="assets/sign.svg" type="image/svg+xml">
+<link rel="preload" href="assets/manrope-700.woff" as="font" type="font/woff" crossorigin>
+<script src="theme.js"></script>
+<script src="settings.js" defer></script>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body id="top">
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="maxpaint" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#02D7FF"/><stop offset=".48" stop-color="#3166ff"/><stop offset="1" stop-color="#ac25fc"/></linearGradient>
+<symbol id="i-phone" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M7.8 3H4a2 2 0 0 0-2 2.2A19 19 0 0 0 18.8 22a2 2 0 0 0 2.2-2v-3.6l-5-2.2-2.2 2.1a16 16 0 0 1-6-6L10 8Z"/></symbol>
+<symbol id="i-calc" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M7.5 6h9v3h-9zM8 13h.1m3.9 0h.1m3.9 0h.1M8 17.5h.1m3.9 0h.1m3.9 0h.1" stroke-width="2"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="i-cross" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="i-caret" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M12 2c2.5 2 6 3.2 9 3.5V12c0 4.7-5.3 8.6-9 10-3.7-1.4-9-5.3-9-10V5.5C6 5.2 9.5 4 12 2Z"/><path d="m8 11.6 2.8 2.8 5.5-5.5"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="m8 9-6-2v13l6 2 8-3 6 2V8l-4-1M8 15v7m8-7v4"/><path d="M17 6.7c0 3-5 8-5 8s-5-5-5-8a5 5 0 0 1 10 0Z"/><circle cx="12" cy="6.8" r="1.6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20M4 6.5q8 3 16 0M4 17.5q8-3 16 0"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M19 11V7l-5-5H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h8M14 2v6h5M8 9h3m-3 4h6m-6 4h3m3 4 1-3 5.5-5.5a1.6 1.6 0 0 1 2 2L17 20Z"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M2 11 12 2l10 9m-18-1v11h16V10m-11 11v-7h6v7"/></symbol>
+<symbol id="i-plot" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M7 4h10M4 7v10M7 20h10M20 7v10M2 2h5v5H2zm15 0h5v5h-5zM2 17h5v5H2zm15 0h5v5h-5zM8 14l6-6m-2 8 4-4"/></symbol>
+<symbol id="i-scales" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M12 3v18m-5 0h10M2 7l20-2M5 7l-4 8a5 5 0 0 0 8 0L5 7Zm14-1-4 8a5 5 0 0 0 8 0l-4-8ZM1 15h8m6-1h8"/></symbol>
+<symbol id="i-bank" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M2 9h20L12 2ZM5 12v6m4-6v6m6-6v6m4-6v6M2 21h20"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="m12 2 3.1 6.4 7 1-5 5 .9 7-6-3.4-6 3.4 1-7-5-5 7-1Z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="i-telegram" viewBox="0 0 24 24" stroke="none"><circle fill="#2aabee" cx="12" cy="12" r="12"/><path fill="white" d="M5 11.6 18 6.5q1.2-.5.9 1L17 17.8q-.3 1.2-1.4.5l-4.1-3c-.7-.5-.3-1 .1-1.4l4.3-4c.5-.5.1-.6-.3-.3L9.8 13.4q-.7.4-1.5.2L5 12.5q-1-.4 0-.9Z"/></symbol>
+<symbol id="i-max" viewBox="0 0 24 24" stroke="none"><rect width="24" height="24" rx="7" fill="url(#maxpaint)"/><path fill="white" fill-rule="evenodd" d="M4.6 20c1.4-.2 2.2-1.1 2.7-1.6 5.5 4.2 13 .3 13-6.5a8.3 8.3 0 0 0-16.6-.3c-.1 2.3 1.5 4.7.9 8.4Zm3.2-4.2c.2-1.8-1-2.4-.8-4.4a5 5 0 1 1 3.3 5.1c-1.1-.5-1.4-1.1-1.6-1.6Z"/></symbol>
+<symbol id="i-whatsapp" viewBox="0 0 24 24" stroke="none"><circle cx="12" cy="12" r="12" fill="#22cb66"/><path stroke="white" stroke-width="1.45" fill="none" d="M4.4 20 5.5 16a7.6 7.6 0 1 1 2.7 2.8Z"/><path fill="#fff" d="M9 7.8c.4-.2 1-.1 1.1.3l.9 2c.2.4-.3.9-.8 1.5.7 1.5 1.7 2.2 3 2.8l1-1.2c.2-.2.5-.2.8-.1l1.9.9c.7.4-.1 2.9-2.1 2.7-2.8-.3-6.5-3.1-7-6.2C7.6 9.3 8 8.4 9 7.8"/></symbol>
+<symbol id="i-zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+<circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5M7.5 10.5h6M10.5 7.5v6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">К содержанию</a>
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><svg viewBox="0 0 760 128" class="brandmark" role="img" aria-label="Независимый оценщик. Правильная оценка и верный расчет" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="amber" x1="0" x2="0.85" y1="0" y2="1"><stop stop-color="#D4AF37"/><stop offset="1" stop-color="#F59E0B"/></linearGradient></defs>
+<g id="identity">
+<g fill="url(#amber)"><g class="wreath"><g class="breath"><g transform="rotate(0 64 64)"><path class="petal" d="M64 1Q49 18 62 29L64 13 66 29Q79 18 64 1Z"/></g>
+<g transform="rotate(30 64 64)"><path class="petal" d="M64 4Q51 17 62.5 26L64 14 65.5 26Q77 17 64 4Z"/></g>
+<g transform="rotate(60 64 64)"><path class="petal" d="M64 4Q51 17 62.5 26L64 14 65.5 26Q77 17 64 4Z"/></g>
+<g transform="rotate(90 64 64)"><path class="petal" d="M64 1Q49 18 62 29L64 13 66 29Q79 18 64 1Z"/></g>
+<g transform="rotate(120 64 64)"><path class="petal" d="M64 4Q51 17 62.5 26L64 14 65.5 26Q77 17 64 4Z"/></g>
+<g transform="rotate(150 64 64)"><path class="petal" d="M64 4Q51 17 62.5 26L64 14 65.5 26Q77 17 64 4Z"/></g>
+<g transform="rotate(180 64 64)"><path class="petal" d="M64 1Q49 18 62 29L64 13 66 29Q79 18 64 1Z"/></g>
+<g transform="rotate(210 64 64)"><path class="petal" d="M64 4Q51 17 62.5 26L64 14 65.5 26Q77 17 64 4Z"/></g>
+<g transform="rotate(240 64 64)"><path class="petal" d="M64 4Q51 17 62.5 26L64 14 65.5 26Q77 17 64 4Z"/></g>
+<g transform="rotate(270 64 64)"><path class="petal" d="M64 1Q49 18 62 29L64 13 66 29Q79 18 64 1Z"/></g>
+<g transform="rotate(300 64 64)"><path class="petal" d="M64 4Q51 17 62.5 26L64 14 65.5 26Q77 17 64 4Z"/></g>
+<g transform="rotate(330 64 64)"><path class="petal" d="M64 4Q51 17 62.5 26L64 14 65.5 26Q77 17 64 4Z"/></g>
+</g></g><g class="human"><circle cx="64" cy="47" r="7.5"/><path d="M34 46Q50 49 64 62Q78 49 94 46Q70 63 64 98Q58 63 34 46Z"/></g></g>
+<g transform="translate(137 24) scale(1.56918 2.1)" fill="#fff"><path transform="translate(0)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM11 0H19V3H17V21H19V24H11V21H13V3H11ZM5 10H14V14H5Z"/>
+<path transform="translate(20.4)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM6 0H17V7H13V3.5H6ZM6 10H14V14H6ZM6 20.5H13V17H17V24H6Z"/>
+<path transform="translate(38.8)" d="M1 7V4Q1 0 5 0H13Q17 0 17 4V9Q17 11 15 11.8Q17 12.5 17 15V20Q17 24 13 24H5Q1 24 1 20V17H5V20H13V14H7V10H13V4H5V7Z"/>
+<path transform="translate(58.199999999999996)" d="M0 24V21H1.5L7 0H12L18 21H20V24H12V21H13.8L12.8 17H6.5L5.5 21H7.5V24ZM7.2 13.5H12L9.5 4Z"/>
+<path transform="translate(79.6)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM6 0H13Q17 0 17 4V9Q17 11 15 11.8Q17.5 12.5 17.5 15V20Q17.5 24 13 24H6V20H13V14H6V10H13V4H6Z"/>
+<path transform="translate(99.0)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM11 0H19V3H17V21H19V24H11V21H13V3H11ZM5 15L14 3V9L5 21Z"/>
+<path transform="translate(119.4)" d="M17 8H13V4H5V20H13V16H17V20Q17 24 13 24H5Q1 24 1 20V4Q1 0 5 0H13Q17 0 17 4Z"/>
+<path transform="translate(138.8)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM11 0H19V3H17V21H19V24H11V21H13V3H11ZM5 15L14 3V9L5 21Z"/>
+<path transform="translate(159.20000000000002)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM5 0H7L12 12L17 0H24V3H22V21H24V24H16V21H18V8L13.5 18H10.5L5 7ZM5 0H7V3H5Z"/>
+<path transform="translate(184.60000000000002)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM6 9H12Q16 9 16 13V20Q16 24 12 24H6V20H12V13H6ZM17 0H25V3H23V21H25V24H17V21H19V3H17Z"/>
+<path transform="translate(211.00000000000003)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM11 0H19V3H17V21H19V24H11V21H13V3H11ZM5 15L14 3V9L5 21ZM4 -5H7Q9.5 -1 12 -5H15Q14 0 9.5 -0.5Q5 0 4 -5Z"/>
+<path transform="translate(240.40000000000003)" d="M1 4Q1 0 5 0H13Q17 0 17 4V20Q17 24 13 24H5Q1 24 1 20ZM5 4V20H13V4Z"/>
+<path transform="translate(259.8)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM11 0H19V3H17V21H19V24H11V21H13V3H11ZM6 20H13V24H6ZM17 20H20V28H16V24H17Z"/>
+<path transform="translate(281.2)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM6 0H17V7H13V3.5H6ZM6 10H14V14H6ZM6 20.5H13V17H17V24H6Z"/>
+<path transform="translate(299.59999999999997)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM11 0H19V3H17V21H19V24H11V21H13V3H11ZM5 10H14V14H5Z"/>
+<path transform="translate(319.99999999999994)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM11 0H19V3H17V21H19V24H11V21H13V3H11ZM22 0H30V3H28V20H31V28H27V24H6V20H24V3H22Z"/>
+<path transform="translate(352.3999999999999)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM11 0H19V3H17V21H19V24H11V21H13V3H11ZM5 15L14 3V9L5 21Z"/>
+<path transform="translate(372.7999999999999)" d="M0 0H8V3H6V21H8V24H0V21H2V3H0ZM6 11L13 3H11V0H19V3H17L10 11L17 21H19V24H11V21H12.5L7 14L6 15Z"/>
+</g>
+<text x="138" y="107" textLength="613" lengthAdjust="spacingAndGlyphs" fill="#c6bcaa" font-family="Arial, sans-serif" font-weight="bold" font-size="21">ПРАВИЛЬНАЯ ОЦЕНКА И ВЕРНЫЙ РАСЧЕТ</text>
+</g></svg></a>
+<nav id="menu" aria-label="Основное меню">
+<a href="#services">Услуги</a>
+<a href="#calc">Калькулятор</a>
+<a href="#regions">География</a>
+<details class="more"><summary>Ещё ▾</summary><div>
+<a href="#work">Пример отчёта</a><a href="#photos">Как снимать объект</a><a href="#faq">Частые вопросы</a><a href="#reviews">Отзывы</a><a href="#about">О нас</a><a href="#credentials">Документы</a>
+</div></details>
+<a href="#contact">Контакты</a>
+<div class="mobile-links">
+<a href="tel:+79168621555" class="tel"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> +7 (916) 862-15-55</a>
+<div class="socials"><a href="https://max.ru/" class="social" data-messenger="MAX" aria-label="Написать в MAX" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-max"/></svg> </a><a href="https://t.me/+79168621555" class="social" data-messenger="Telegram" aria-label="Написать в Telegram" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg> </a><a href="https://wa.me/79168621555" class="social" data-messenger="WhatsApp" aria-label="Написать в WhatsApp" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> </a></div>
+<button class="btn gold" data-call>Заказать звонок</button>
+</div>
+</nav>
+<div class="actions"><button id="theme" type="button" aria-label="Переключить тему"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g><path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg></button>
+<a href="tel:+79168621555" class="tel" aria-label="Позвонить +7 916 862-15-55"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> <span>+7 (916) 862-15-55</span></a>
+<!-- Ссылка MAX меняется сразу для всей страницы в начале script.js. -->
+<div class="socials"><a href="https://max.ru/" class="social" data-messenger="MAX" aria-label="Написать в MAX" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-max"/></svg> </a><a href="https://t.me/+79168621555" class="social" data-messenger="Telegram" aria-label="Написать в Telegram" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg> </a><a href="https://wa.me/79168621555" class="social" data-messenger="WhatsApp" aria-label="Написать в WhatsApp" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> </a></div>
+<button class="btn outline" data-call>Заказать звонок</button>
+<button id="burger" aria-controls="menu" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+</div></div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="heading">
+<div class="visual" aria-hidden="true">
+<picture><source media="(max-width: 720px)" srcset="assets/small.webp"><img src="assets/house.webp" srcset="assets/medium.webp 1104w, assets/house.webp 1536w" sizes="(max-width: 919px) 100vw, (max-width: 1733px) 75vw, 1300px" alt="" width="1536" height="1024" fetchpriority="high"></picture>
+<svg class="survey" viewBox="0 0 1536 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<g id="point"><circle r="24" fill="url(#halo)"/><circle r="9" stroke="#ffd878" stroke-width="1.5"/><circle r="5" fill="#ffdf91"/></g>
+<radialGradient id="halo"><stop stop-color="#ffbf3b" stop-opacity=".85"/><stop offset="1" stop-color="#ffae13" stop-opacity="0"/></radialGradient>
+</defs>
+<g stroke="#ffcf71">
+<path d="M56 705 466 764 1010 850 1440 760 1580 723" stroke-width="2.1"/>
+<path d="M1010 850 1640 951M1440 760l195 24M466 764 0 814M1010 850 60 1050M1440 760l295 37" stroke-width="1.5" stroke-dasharray="9 10" opacity=".65"/>
+<path d="M466 764v-60M1010 850v-66M1440 760v-62" stroke-dasharray="4 5" stroke-width="1.4"/>
+<path d="M466 704 1010 784 1440 698" stroke-dasharray="7 8" stroke-width="1.4" opacity=".86"/>
+<path d="M466 704V764L1010 850 1440 760V698L1010 784Z" stroke="none" fill="#edb33c" opacity=".075"/>
+</g>
+<use href="#point" x="466" y="764"/><use href="#point" x="1010" y="850"/><use href="#point" x="1440" y="760"/>
+<g fill="#ffe4a3" font-family="Arial,sans-serif" font-size="21" letter-spacing="1">
+<text transform="translate(723 791) rotate(9)">40,0 м</text>
+<text transform="translate(1190 798) rotate(-12)">30,0 м</text></g>
+<path d="M950 373 1040 188H1125" stroke="#fdd280" stroke-width="1.7"/><use href="#point" x="950" y="373"/>
+</svg>
+<div class="measurement"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg> <span>Дом <b>245 м²</b></span></div>
+</div>
+<div class="glow" aria-hidden="true"></div>
+<div class="wrap hero-main">
+<h1 id="heading">Независимая оценка<br> недвижимости<br> и кадастровые работы <span>в Московской области и по всей России</span></h1>
+<p>Официальные отчёты для суда, купли-продажи, Росвоенипотеки и нотариуса. Выезд по Подмосковью и дистанционная работа с любыми регионами РФ.</p>
+<div class="buttons"><a class="btn gold" href="#calc"><svg class="icon" aria-hidden="true"><use href="#i-calc"/></svg> Рассчитать стоимость</a><a href="https://max.ru/" class="btn glass" data-messenger="MAX" aria-label="Написать в MAX" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-max"/></svg> MAX</a><a href="https://t.me/+79168621555" class="btn glass" data-messenger="Telegram" aria-label="Написать в Telegram" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg> Telegram</a></div>
+</div>
+<ul class="wrap benefits glass">
+<li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> <div><a class="doc-jump" href="#credentials"><strong>Свидетельство СРО</strong><span>Все документы →</span></a></div></li>
+<li><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg> <div><strong>Московская область</strong><span><a class="doc-jump" href="#regions">Зона выезда →</a></span></div></li>
+<li><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg> <div><strong>Работаем по всей РФ</strong><span>ЭЦП или доставка</span></div></li>
+<li><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg> <div><strong>Прошитый оригинал</strong><span>или электронный с ЭЦП</span></div></li>
+</ul>
+</section>
+<section class="wrap block" id="services">
+<div class="section-head">
+<h2>Наши услуги</h2>
+<div class="switch" role="group" aria-label="Категории услуг">
+<button aria-pressed="true" aria-controls="valuation">Независимая оценка</button>
+<button aria-pressed="false" aria-controls="cadastre">Кадастровые услуги</button>
+</div></div>
+<div id="valuation" class="cards"><article class="card glass">
+<img src="assets/service-0.webp" width="623" height="414" loading="lazy" decoding="async" alt="">
+<div><h3>Оценка жилых домов</h3><p>ИЖС, садовые дома в СНТ и загородные коттеджи. Учитываем состояние дома, участок и коммуникации.</p>
+<button type="button" class="pick" data-service="0" aria-label="Выбрать услугу «Оценка жилых домов»">Выбрать <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+</article>
+<article class="card glass">
+<img src="assets/service-1.webp" width="623" height="414" loading="lazy" decoding="async" alt="">
+<div><h3>Оценка земельных участков</h3><p>Для сделки, наследства или суда. Учитываем назначение земли, подъезд и доступ к инженерным сетям.</p>
+<button type="button" class="pick" data-service="1" aria-label="Выбрать услугу «Оценка земельных участков»">Выбрать <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+</article>
+<article class="card glass">
+<img src="assets/service-2.webp" width="623" height="414" loading="lazy" decoding="async" alt="">
+<div><h3>Оценка квартир и комнат</h3><p>Для ипотеки, продажи или раздела имущества. Сравним с аналогами в вашем районе.</p>
+<button type="button" class="pick" data-service="2" aria-label="Выбрать услугу «Оценка квартир и комнат»">Выбрать <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+</article></div>
+<div id="cadastre" class="cards" hidden><article class="card glass">
+<img src="assets/service-3.webp" width="623" height="414" loading="lazy" decoding="async" alt="">
+<div><h3>Межевание</h3><p>Уточним границы, вынесем точки в натуру, подготовим документы для раздела или объединения участков.</p>
+<button type="button" class="pick" data-service="3" aria-label="Выбрать услугу «Межевание»">Выбрать <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+</article>
+<article class="card glass">
+<img src="assets/service-4.webp" width="623" height="414" loading="lazy" decoding="async" alt="">
+<div><h3>Технический план</h3><p>Для регистрации дома в Росреестре. Уточним контур здания, площадь и расположение на участке.</p>
+<button type="button" class="pick" data-service="4" aria-label="Выбрать услугу «Технический план»">Выбрать <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+</article>
+<article class="card glass">
+<img src="assets/service-5.webp" width="623" height="414" loading="lazy" decoding="async" alt="">
+<div><h3>Кадастровые работы</h3><p>Сопроводим весь процесс от проверки сведений ЕГРН и съёмки до подготовки комплекта для учёта.</p>
+<button type="button" class="pick" data-service="5" aria-label="Выбрать услугу «Кадастровые работы»">Выбрать <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+</article></div>
+</section>
+<section id="calc" class="band">
+<div class="wrap block">
+<h2>Расчёт стоимости и сроков</h2>
+<div class="calc-layout">
+<div class="inputs">
+<label>Услуга<select id="service"><option value="0">Оценка жилых домов</option><option value="1">Оценка земельных участков</option><option value="2">Оценка квартир и комнат</option><option value="3">Межевание</option><option value="4">Технический план</option><option value="5">Кадастровые работы</option></select></label>
+<label>Расположение объекта<select id="location"></select></label>
+<label>Цель работы<select id="purpose"></select></label>
+<div class="fields"><label><span id="unit">Площадь, м²</span><input id="size" inputmode="decimal" type="number" step="0.01" min="0.01" max="100000" required value="120"></label>
+<label>Объектов одного типа<input type="number" id="quantity" min="1" max="20" required value="1"></label></div>
+<small>Укажите площадь одного объекта. Для объектов разной площади сделайте отдельные расчёты.</small>
+<label>Осмотр<select id="visit"></select></label>
+<label class="opt" id="landOpt"><input type="checkbox" id="withLand">Оценить также землю под домом</label>
+<label class="opt"><input type="checkbox" id="fast">Срочно, по согласованию</label>
+<fieldset><legend>Формат получения</legend>
+<label class="choice"><input type="radio" name="format" value="Электронный с ЭЦП" checked><span>Электронный документ с ЭЦП<small>На почту сразу после подписания по всей России</small></span></label>
+<label class="choice"><input type="radio" name="format" value="Бумажный оригинал"><span>Прошитый оригинал с синей печатью<small>Лично в МО или с доставкой СДЭК / Почтой России</small></span></label>
+</fieldset>
+</div>
+<div class="estimate glass"><p class="eyebrow">Предварительный расчёт</p>
+<div class="figures" aria-live="polite">
+<div>Ориентировочно<strong id="cost"></strong></div><div>Подготовка<strong id="days"></strong></div>
+</div>
+<div id="breakdown"></div><h3>Что понадобится</h3><ul id="documents" class="list"></ul>
+<a id="photo-link" class="register-link" href="#photos">Какие фото сделать →</a><p id="terms"></p>
+<button class="btn gold" id="proceed">Оформить расчёт <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+</div></div></div>
+</section>
+<section id="work" class="wrap block">
+<div class="section-head"><h2>Пример выполненной работы</h2><a class="register-link" href="#reviews">Отзывы клиентов ↘</a></div>
+<article class="example glass">
+ <div><p class="eyebrow">Квартира · Для органов опеки</p>
+ <h3>Как определили стоимость однокомнатной квартиры</h3>
+ <p>Оценщик сверил планировку с документами, проверил состояние отделки и сопоставил квартиру с тремя предложениями на вторичном рынке. В расчёте учёл площадь, этаж, вид из окон и другие различия.</p>
+ <dl><div><dt>После поправок</dt><dd>116 555 ₽/м²</dd></div><div><dt>Рыночная стоимость</dt><dd>3 300 000 ₽</dd></div></dl>
+ <p>Это стоимость квартиры на дату оценки. Сведения о заказчике и адрес исключены.</p>
+ <button class="pick" id="caseCalc">Рассчитать цену услуги →</button></div>
+ <div class="paper-panel"><a href="report-sample.pdf" target="_blank" rel="noopener" class="paper-link" aria-label="Открыть образец отчёта PDF"><img width="318" height="450" src="assets/report-cover.png" loading="lazy" alt="Первая страница образца отчёта"></a>
+ <a href="report-sample.pdf" target="_blank" rel="noopener" class="btn gold">Открыть образец PDF</a>
+ <small>4 страницы изложения по отчёту на 86 страницах</small></div>
+</article></section>
+<section id="regions" class="wrap block">
+<h2>География работы</h2><div class="zone-box glass">
+ <div><svg id="zone-map" viewBox="0 0 640 520" role="group" aria-label="Схема направлений выезда. Выберите город">
+ <defs><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="currentColor" opacity=".1"/></pattern></defs>
+ <rect width="640" height="520" fill="url(#grid)"/>
+ <g fill="none" stroke="currentColor" opacity=".2" stroke-width="2">
+ <ellipse cx="273" cy="85" rx="88" ry="43"/><ellipse cx="273" cy="85" rx="198" ry="135" stroke-dasharray="6 6"/>
+ <path d="M-5 319 Q180 403 385 396T650 289M11 68Q134 201 326 130T642 86M40 488Q143 235 276 85L604 445M291 0L260 230 292 526"/>
+ </g><g id="roads"></g><g id="markers"></g></svg>
+ <div class="key"><span>● Обычный выезд</span><span>○ Согласование</span></div></div>
+ <div class="zone-info"><p class="eyebrow">Ориентировочная схема</p><h3>Куда выезжает специалист?</h3>
+ <p>Работаем почти по всей Московской области. От Ступина обычно выезжаем до Москвы. Более дальние адреса согласуем отдельно.</p>
+ <label>Город или район<select id="zone"></select></label>
+ <p id="zone-message" aria-live="polite"></p>
+ <button id="use-zone" class="btn gold">Рассчитать для этого города</button></div>
+</div>
+<nav class="city-list" aria-label="Страницы городов"><a href="stupino.html">Ступино</a><a href="kashira.html">Кашира</a><a href="domodedovo.html">Домодедово</a><a href="podolsk.html">Подольск</a><a href="chekhov.html">Чехов</a><a href="serpukhov.html">Серпухов</a><a href="kolomna.html">Коломна</a><a href="vidnoe.html">Видное</a><a href="ramenskoe.html">Раменское</a><a href="moscow.html">Москва</a></nav>
+
+<div class="two">
+<article class="glass region"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg> <h3>Московская область</h3><b>Маршрут по согласованию</b>
+<p>Согласуем удобное время, приедем на объект и сделаем фотографии. Для кадастровых работ проведём геодезическую съёмку на местности.</p>
+<p>Прошитый оригинал передадим лично. Электронный документ отправим на почту.</p></article>
+<article class="glass region"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg> <h3>Вся Россия</h3><b>Дистанционная работа</b>
+<p>Оценим квартиру, дом или участок по выписке ЕГРН и вашим фотографиям. Подскажем, с каких ракурсов снять объект. Для кадастровых работ уточним, потребуются ли замеры на месте.</p>
+<p>Подпишем отчёт усиленной квалифицированной ЭЦП. Бумажный оригинал отправим курьером или почтой.</p></article>
+</div>
+</section>
+<section class="wrap block" id="goals">
+<h2>Для каких целей мы работаем</h2>
+<div class="four">
+<article><svg class="icon" aria-hidden="true"><use href="#i-scales"/></svg><h3>Для суда</h3><p>При разделе имущества, наследовании или оспаривании стоимости определим дату оценки и обоснуем расчёт рыночной стоимости.</p></article>
+<article><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><h3>Для Росвоенипотеки</h3><p>Проверим требования ФГКУ «Росвоенипотека» и банка к объекту, фотографиям и отчёту для военной ипотеки в вашем регионе.</p></article>
+<article><svg class="icon" aria-hidden="true"><use href="#i-bank"/></svg><h3>Для сделки и ипотеки</h3><p>Сопоставим объект с предложениями на рынке, учтём ремонт и расположение. Для ипотеки уточним формат отчёта у банка.</p></article>
+<article><svg class="icon" aria-hidden="true"><use href="#i-plot"/></svg><h3>Для кадастрового учёта</h3><p>Проверим сведения ЕГРН. Для дома подготовим технический план, для уточнения границ участка — межевой.</p></article>
+</div>
+</section>
+<section class="wrap block" id="steps">
+<h2>Как мы работаем</h2>
+<ol class="timeline four">
+<li><h3>Консультация</h3><p>Бесплатно изучим документы онлайн. Можно связаться по телефону, через MAX или Telegram.</p></li>
+<li><h3>Осмотр объекта</h3><p>Выедем по Московской области или проверим ваши снимки и документы для дистанционной оценки.</p></li>
+<li><h3>Расчёты и подготовка</h3><p>Подготовим отчёт по федеральным стандартам оценки (ФСО) или план в соответствии с 218-ФЗ.</p></li>
+<li><h3>Передача документа</h3><p>Готовый файл с ЭЦП отправим на почту за 5 минут после подписания. Прошитый оригинал передадим лично или доставкой.</p></li>
+</ol>
+</section>
+<section class="band" id="photos">
+<div class="wrap block">
+ <div class="section-head"><h2>Как сфотографировать объект</h2>
+ <div class="switch" id="photoSwitch" role="group" aria-label="Выберите тип объекта">
+ <button data-type="flat" aria-pressed="true">Квартира</button><button data-type="house" aria-pressed="false">Дом с участком</button></div></div>
+ <div class="guide-head"><div><h3>Каждое помещение — с двух сторон</h3>
+ <p>Сначала снимите от двери к противоположной стене, затем вернитесь к виду на вход из противоположного угла. Захватите пол, потолок и стены. Снимайте все помещения, включая кухню, коридор, санузлы и кладовые. Подпишите кадры по техпаспорту, например «Помещение 3 — от двери» и «Помещение 3 — к двери».</p>
+ <p id="guide-note"></p></div>
+ <svg viewBox="0 0 310 184" role="img" aria-label="План комнаты с двумя противоположными точками съёмки">
+ <path d="M86 142H30V20H280V142H138M86 142v-50a50 50 0 0 1 50 50" fill="none" stroke="currentColor" stroke-width="3"/>
+ <path d="M85 114 155 32 252 92Z" fill="#d9a544" opacity=".32"/><path d="M250 45 150 131 55 68Z" fill="#6ba0cd" opacity=".42"/>
+ <circle cx="85" cy="114" r="13" fill="#edc16c"/><circle cx="250" cy="45" r="13" fill="#95c7e9"/>
+ <g text-anchor="middle" fill="#101214" font-weight="bold"><text x="85" y="120">1</text><text x="250" y="51">2</text></g>
+ <text x="108" y="169" fill="currentColor" text-anchor="middle" font-size="12">Вход</text></svg>
+ </div>
+ <div class="photo-controls"><label>Помещений по плану<input id="rooms" type="number" min="1" max="100" step="1" value="7"></label>
+ <div><strong id="photo-count" aria-live="polite"></strong><progress id="progress" max="1" value="0"></progress></div>
+ <button class="btn outline" id="print-guide">Печать / PDF</button><button class="reset" id="clear-guide">Сбросить</button></div>
+ <p class="local-note">Отметьте готовые ракурсы или выберите снимки для самопроверки. Файлы остаются на устройстве до перезагрузки страницы. Для передачи оценщику согласуйте канал связи.</p>
+ <div id="shots"></div>
+</div></section>
+<section class="wrap block" id="faq">
+<h2>Частые вопросы</h2>
+<div class="questions">
+<details><summary>Когда можно обойтись без выезда?</summary><p>Для дистанционной оценки пришлите сведения из ЕГРН и фотографии по инструкции. Мы проверим, достаточно ли их для вашей задачи и подходит ли такой формат получателю отчёта. Если нужны измерения на местности, согласуем их отдельно.</p></details>
+<details><summary>Выезжаете ли вы за Москву?</summary><p>Обычный маршрут начинается в Ступине и доходит до Москвы. Укажите населённый пункт и ближайшее шоссе. Для более дальних адресов уточним возможность и стоимость поездки до заказа.</p></details>
+<details><summary>Что подготовить для нотариуса или органов опеки?</summary><p>Уточните, на какую дату нужна оценка и какие объекты входят в запрос. Подготовьте выписку ЕГРН, план и перечень требований получателя. Для опеки может понадобиться оценка нескольких объектов.</p></details>
+<details><summary>Как посчитать количество фотографий?</summary><p>Укажите все помещения по плану, включая нежилые. На каждое нужны два встречных кадра. Отдельно снимите виды из окон, фасад и все дефекты. Для дома добавьте участок и инженерные коммуникации. <a href="#photos">Открыть инструкцию</a></p></details>
+<details><summary>Почему окончательная цена может отличаться?</summary><p>Калькулятор показывает ориентир. Уточним площадь, маршрут, объём документов и требования получателя. Согласуем сумму до начала работы. Доставка и дополнительные полевые работы рассчитываются отдельно.</p></details>
+<details><summary>Когда начинается отсчёт срока?</summary><p>Когда согласованы условия, получен полный комплект документов и проведён необходимый осмотр. Время доставки бумажного экземпляра и рассмотрения документов ведомством в расчёт не входит.</p></details>
+<details><summary>Как получить отчёт в другом регионе?</summary><p>Электронную версию с подписью направим на почту. Для бумажного экземпляра уточним адрес и согласуем доставку СДЭК или Почтой России.</p></details>
+<details><summary>Чем технический план отличается от межевого?</summary><p>Технический план описывает здание или помещение. Для уточнения границ, раздела или объединения земли нужен межевой план. Если есть уведомление Росреестра, сообщите причину приостановки.</p></details>
+</div></section>
+<section id="reviews" class="wrap block"><div class="review-box glass"><div><p class="eyebrow">Яндекс Карты</p><h2>Отзывы клиентов</h2><p>Читайте отзывы в карточке организации. Если мы уже работали вместе, расскажите, какую задачу вы решали и как прошла оценка.</p></div><a id="reviews-url" class="btn gold" href="https://yandex.ru/maps/-/CXdkzHKI" target="_blank" rel="noopener noreferrer">Открыть отзывы ↗</a></div></section>
+<section class="band" id="about">
+<div class="wrap block about">
+<div><h2>О компании</h2><p>«Независимый оценщик» объединяет оценщиков и кадастровых инженеров. У нас многолетний опыт работы с недвижимостью, в том числе по стандартам крупных банков, включая Сбер.</p></div>
+<ul class="list">
+<li>Документы об образовании и квалификации оценщика</li>
+<li>Страхование ответственности оценщика</li>
+<li>Официальные отчёты для представления в суды по всей России, банки и ФГКУ «Росвоенипотека»</li>
+</ul></div></section>
+<!-- Начало раздела документов -->
+<section id="credentials" class="wrap block" aria-labelledby="credentials-heading">
+  <div class="credentials-head">
+    <div><h2 id="credentials-heading">Документы оценщика</h2>
+      <p>Антон Александрович Быков</p>
+    </div>
+    <a class="register-link" href="https://sroarmo.ru/reestr" target="_blank" rel="noopener noreferrer">Проверить в реестре АРМО <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+  <div class="credentials-grid">
+    <a class="credential glass" href="assets/docs/qualification.webp" data-until="2028-03-14" aria-haspopup="dialog">
+      <span class="doc-cover">
+        <img src="assets/docs/qualification.webp" loading="lazy" decoding="async" width="1273" height="1752" alt="">
+        <span class="doc-open"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+      </span>
+      <span class="doc-info">
+        <strong>Квалификационный аттестат</strong>
+        <span class="doc-desc">Оценка недвижимости</span>
+        <span class="doc-ref">№ 047144-1</span>
+        <span class="doc-date">Срок до 14.03.2028</span>
+      </span>
+    </a>
+    <a class="credential glass" href="assets/docs/sro.webp" aria-haspopup="dialog">
+      <span class="doc-cover">
+        <img src="assets/docs/sro.webp" loading="lazy" decoding="async" width="589" height="848" alt="">
+        <span class="doc-open"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+      </span>
+      <span class="doc-info">
+        <strong>Свидетельство СРО</strong>
+        <span class="doc-desc">НП «АРМО» · Реестр № 947</span>
+        <span class="doc-ref">№ 1472-08</span>
+        <span class="doc-date">Выдано 21.01.2008</span>
+      </span>
+    </a>
+    <a class="credential glass" href="assets/docs/insurance.webp" data-until="2027-01-14" aria-haspopup="dialog">
+      <span class="doc-cover">
+        <img src="assets/docs/insurance.webp" loading="lazy" decoding="async" width="1241" height="1754" alt="">
+        <span class="doc-open"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+      </span>
+      <span class="doc-info">
+        <strong>Страховой полис</strong>
+        <span class="doc-desc">Ингосстрах · 5 000 000 ₽</span>
+        <span class="doc-ref">№ 433-001010/26</span>
+        <span class="doc-date">15.01.2026 — 14.01.2027</span>
+      </span>
+    </a>
+    <a class="credential glass" href="assets/docs/diploma.webp" aria-haspopup="dialog">
+      <span class="doc-cover">
+        <img src="assets/docs/diploma.webp" loading="lazy" decoding="async" width="880" height="622" alt="">
+        <span class="doc-open"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+      </span>
+      <span class="doc-info">
+        <strong>Диплом</strong>
+        <span class="doc-desc">Профессиональная переподготовка</span>
+        <span class="doc-ref">Оценка стоимости предприятия (бизнеса)</span>
+        <span class="doc-date">ПП № 563136 · 20.02.2007</span>
+      </span>
+    </a>
+  </div>
+  <p class="doc-hint">Нажмите на документ, чтобы увеличить его. В публичных копиях часть данных скрыта.</p>
+</section>
+<!-- Конец раздела документов -->
+<section class="wrap block contact" id="contact">
+<div><h2>Обсудим вашу задачу</h2>
+<p>Расскажите, какой объект нужно оценить или поставить на учёт. Уточним детали, сроки и стоимость.</p>
+<a href="tel:+79168621555" class="tel"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> +7 (916) 862-15-55</a>
+<a href="mailto:9168621555@mail.ru" class="tel"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> 9168621555@mail.ru</a>
+<div class="buttons"><a href="https://max.ru/" class="btn glass" data-messenger="MAX" aria-label="Написать в MAX" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-max"/></svg> MAX</a><a href="https://t.me/+79168621555" class="btn glass" data-messenger="Telegram" aria-label="Написать в Telegram" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg> Telegram</a></div></div>
+<div class="glass form-box">
+<form class="lead" method="post" action="/api/lead">
+<div class="fields">
+<label>Имя<input name="name" autocomplete="given-name" required maxlength="70" pattern=".*\S.*" placeholder="Как к вам обращаться"></label>
+<label>Телефон<input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="+7 (___) ___-__-__"></label>
+<label>Город или регион<input name="city" autocomplete="address-level2" required maxlength="90" pattern=".*\S.*" placeholder="Например, Ступино"></label>
+<label>Услуга<select name="service"><option value="-1">Нужна консультация</option><option value="0">Оценка жилых домов</option><option value="1">Оценка земельных участков</option><option value="2">Оценка квартир и комнат</option><option value="3">Межевание</option><option value="4">Технический план</option><option value="5">Кадастровые работы</option></select></label>
+</div>
+<label>Как с вами связаться<select name="contact"><option>Звонок</option><option>MAX</option><option>Telegram</option><option>WhatsApp</option></select></label>
+<label>Комментарий<textarea name="comment" rows="2" maxlength="800" placeholder="Уточнения или имя пользователя в мессенджере"></textarea></label>
+<label class="honey" aria-hidden="true">Сайт<input name="website" autocomplete="off" tabindex="-1"></label>
+<div class="consent"><input type="checkbox" required name="consent" aria-label="Дать согласие на обработку персональных данных"><span>Даю <button type="button" data-info="agreement">согласие на обработку персональных данных</button>. <button type="button" data-info="privacy">Политика конфиденциальности</button></span></div>
+<p class="error" role="alert" hidden></p>
+<button type="submit" class="btn gold">Отправить заявку <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+</form>
+</div>
+</section>
+</main>
+<footer><div class="wrap">
+<div class="foot">
+<a class="brand" href="#top" aria-label="Независимый оценщик — наверх"><svg class="brandmark" viewBox="0 0 760 128" aria-hidden="true"><use href="#identity"/></svg></a>
+<div>Московская область и вся<br> Российская Федерация</div>
+<div><a href="tel:+79168621555">+7 (916) 862-15-55</a><br><a href="mailto:9168621555@mail.ru">9168621555@mail.ru</a></div>
+<div class="socials"><a href="https://max.ru/" class="social" data-messenger="MAX" aria-label="Написать в MAX" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-max"/></svg> </a><a href="https://t.me/+79168621555" class="social" data-messenger="Telegram" aria-label="Написать в Telegram" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg> </a><a href="https://wa.me/79168621555" class="social" data-messenger="WhatsApp" aria-label="Написать в WhatsApp" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> </a></div></div>
+<div class="legal"><span>© Независимый оценщик · ИНН 501902778997</span><a href="#credentials">Документы оценщика</a><button data-info="privacy">Политика конфиденциальности</button></div>
+</div></footer>
+<dialog id="doc-viewer" aria-labelledby="doc-name">
+  <div class="doc-toolbar">
+    <div aria-live="polite"><h2 id="doc-name">Документ</h2><span id="doc-meta"></span></div>
+    <button class="close" type="button" aria-label="Закрыть документ"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button>
+  </div>
+  <div class="doc-scroll" tabindex="0" role="region" aria-label="Просмотр документа">
+    <img id="doc-image" alt="">
+  </div>
+  <div class="doc-tools">
+    <button type="button" aria-label="Предыдущий документ" id="doc-prev"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <span id="doc-count"></span>
+    <button type="button" aria-label="Следующий документ" id="doc-next"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <button type="button" id="doc-zoom" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg><span>Увеличить</span></button>
+  </div>
+</dialog>
+<dialog id="order" aria-labelledby="title-order"><button class="close" aria-label="Закрыть"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button>
+<h2 id="title-order">Заказать звонок</h2><div class="summary" hidden></div>
+<div class="mount"></div><div class="buttons"><a href="https://max.ru/" class="btn glass" data-messenger="MAX" aria-label="Написать в MAX" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-max"/></svg> MAX</a><a href="https://t.me/+79168621555" class="btn glass" data-messenger="Telegram" aria-label="Написать в Telegram" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg> Telegram</a></div>
+</dialog>
+<dialog id="done" aria-labelledby="title-done"><button class="close" aria-label="Закрыть"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button>
+<svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> <h2 id="title-done">Заявка принята</h2>
+<p>Заявка <b></b> зарегистрирована. Свяжемся с вами выбранным способом.</p>
+<div class="buttons"><a href="https://max.ru/" class="btn glass" data-messenger="MAX" aria-label="Написать в MAX" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-max"/></svg> MAX</a><a href="https://t.me/+79168621555" class="btn glass" data-messenger="Telegram" aria-label="Написать в Telegram" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg> Telegram</a></div></dialog>
+<dialog id="privacy" aria-labelledby="title-privacy"><button class="close" aria-label="Закрыть"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button>
+<h2 id="title-privacy">Политика конфиденциальности</h2>
+<p>Оператор сайта «Независимый оценщик», ИНН 501902778997, принимает обращения по адресу <a href="mailto:9168621555@mail.ru">9168621555@mail.ru</a>.</p>
+<h3>Какие данные мы используем</h3>
+<p>Для ответа на запрос, расчёта стоимости и согласования работ получаем имя, телефон, регион, услугу, способ связи, комментарий и параметры расчёта. Не указывайте в комментарии паспортные данные и сведения о других людях.</p>
+<h3>Обработка и хранение</h3>
+<p>С согласия заявителя регистрируем обращение на сервере в России, передаём его ответственному специалисту через Почту Mail. Для служебных уведомлений используем Telegram. По умолчанию уведомление содержит только номер заявки и вид услуги. Для ответа используем выбранный вами канал связи.</p>
+<p>Карточка заявки, статус и рабочие заметки хранятся на сервере до 30 дней с даты обращения. Снимки из памятки обрабатываются только в вашем браузере. Данные очереди удаляются после отправки уведомлений или в течение 7 дней. Переписку по обращению без заключения договора удаляем в течение 30 дней после завершения консультации. При заключении договора действуют предусмотренные для него сроки хранения.</p>
+<h3>Защита и ваши права</h3>
+<p>Доступ предоставляется только уполномоченным лицам. Для защиты от спама временно учитываем IP-адрес. На сайте нет рекламных трекеров. При переходе в мессенджер действуют правила его владельца.</p>
+<p>Запросить сведения, исправление, удаление данных или отозвать согласие можно письмом на 9168621555@mail.ru с указанием номера заявки. При отсутствии иных оснований прекратим обработку и удалим сведения.</p>
+</dialog>
+<dialog id="agreement" aria-labelledby="title-agreement"><button class="close" aria-label="Закрыть"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button>
+<h2 id="title-agreement">Согласие на обработку персональных данных</h2>
+<p>Я добровольно разрешаю оператору сайта «Независимый оценщик» (ИНН 501902778997) обрабатывать указанные мной имя, телефон, регион, способ связи, услугу, комментарий и параметры расчёта для ответа на обращение и согласования услуги.</p>
+<p>Разрешаю сбор, запись, хранение, уточнение, использование, передачу специалисту через Почту Mail и удаление этих данных с применением средств автоматизации и без них. Прошу связаться со мной по выбранному каналу. Согласие не распространяется на рекламу.</p>
+<p>Согласие действует до достижения цели обращения или отзыва. Для отзыва напишу на 9168621555@mail.ru. Если договор не заключён и нет иных оснований для хранения, данные удаляются в течение 30 дней после завершения консультации или отзыва.</p>
+</dialog>
+</body></html>

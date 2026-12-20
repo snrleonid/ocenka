@@ -1,0 +1,48 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Настройка выездов</title>
+<style>
+*{box-sizing:border-box}body{color:#f6f7fa;background:#0a0c10;font:16px/1.5 system-ui;margin:5% auto;padding:0 4%;max-width:1260px}b,output{color:#edc36a}h1{font-size:clamp(28px,5vw,46px);margin:8px 0}main{display:grid;grid-template-columns:1.55fr 1fr;gap:3%;margin:2em auto}section,svg{border-radius:18px;border:1px solid #ffffff24;background:#14181e;padding:22px}svg{width:100%;padding:0;cursor:crosshair;background-size:5% 5%;background-image:linear-gradient(to right,#ffffff0a 1px,transparent 1px),linear-gradient(to bottom,#ffffff0a 1px,transparent 1px)}text{fill:white;text-anchor:middle;font:18px system-ui}input,select,button{padding:10px;background:#232934;color:white;border:1px solid #ffffff34;border-radius:8px;font:inherit;width:100%;margin:5px 0 14px}button{background:#efc168;color:#121820;font-weight:bold;cursor:pointer}div{display:flex;gap:10px}p,label{color:#ccd2dc}article,section{min-width:0} @media(max-width:750px){main{display:block}}
+</style>
+<b>НЕЗАВИСИМЫЙ ОЦЕНЩИК</b><h1>Зона выезда</h1>
+<p>Откройте актуальный файл public/settings.js из архива или с сервера. Настройки обрабатываются на этом устройстве.</p>
+<input aria-label="Файл настроек" type="file" id="file" accept=".js"><output id="msg"></output>
+<main id="panel" style="display:none"><article><svg viewBox="0 0 640 520" id="map"></svg><p>Выберите город справа. Нажмите на сетку, чтобы переместить его. Золотая точка означает обычный выезд, пустой круг — по согласованию. Дистанционные направления доступны только в списке.</p></article>
+<section><label>Город<select id="city"></select></label><label>Зона<select id="mode"><option value="visit">Обычный выезд</option><option value="agree">По согласованию</option><option value="remote">Дистанционно</option></select></label>
+<label>Доплата за поездку, ₽<input id="fee" type="number" min="0" max="1000000" required></label><div><label>X<input type="number" id="x" min="0" max="640"></label><label>Y<input type="number" id="y" min="0" max="520"></label></div>
+<p>Очистите обе координаты, чтобы скрыть точку, оставив город в списке.</p><button id="save">Скачать settings.js</button>Замените файл в public и обновите сайт через Ctrl + F5. Перед заменой сохраните прежнюю версию.</section></main>
+<script>
+const $=s=>document.getElementById(s),fields=['mode','fee','x','y'],svg=$('map');
+let source,cities,pattern=/cities:\s*(\[[\s\S]*?\])\s*,/;
+$('file').onchange=async e=>{
+ $('panel').style.display='none';
+ try{
+ source=await e.target.files[0].text();
+ cities=JSON.parse(source.match(pattern)[1]);
+ $('city').replaceChildren(...cities.map((c,i)=>new Option(c.name,i)));
+ load();$('panel').style.display='';$('msg').textContent='Изменения сохраняются в скачанном файле.';
+ }catch{$('msg').textContent='Выберите settings.js из версии 3.'}
+};
+function load(){const c=cities[$('city').value];for(const k of fields)$(k).value=c[k]??'';draw()}
+function draw(){
+ svg.replaceChildren();
+ function node(tag,attrs,label=''){let n=document.createElementNS(svg.namespaceURI,tag);for(const k in attrs)n.setAttribute(k,attrs[k]);n.textContent=label;svg.append(n)}
+ cities.forEach(({x,y,name,mode},i)=>{
+ if(x==null||y==null||mode==='remote')return;
+ if(i==$('city').value)node('circle',{cx:x,cy:y,r:16,fill:'none',stroke:'#9cd5ff','stroke-width':3});
+ node('circle',{cx:x,cy:y,r:6,fill:mode==='visit'?'#edc36a':'none',stroke:'#edc36a','stroke-width':2});node('text',{x,y:y+27},name);
+ });
+}
+function edit(){
+ const c=cities[$('city').value];
+ for(const k of fields){const el=$(k);if(!el.checkValidity()){el.reportValidity();return false}
+ if(el.value==='')delete c[k];else c[k]=k==='mode'?el.value:+el.value}
+ draw();return true
+}
+$('city').onchange=load;for(const k of fields)$(k).onchange=edit;
+svg.onclick=e=>{const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());$('x').value=Math.round(p.x);$('y').value=Math.round(p.y);edit()};
+$('save').onclick=()=>{
+ if(!edit())return;
+ const bad=cities.find(c=>(c.x==null)!==(c.y==null));if(bad)return alert('Укажите обе координаты или очистите обе. Город — '+bad.name);
+ const result=source.replace(pattern,()=> 'cities: [\n    '+cities.map(c=>JSON.stringify(c)).join(',\n    ')+'\n  ],');
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([result],{type:'text/javascript'}));a.download='settings.js';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+</script></html>

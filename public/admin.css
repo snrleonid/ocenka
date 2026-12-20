@@ -1,0 +1,16 @@
+#login{max-width:440px;margin:6vh auto}
+form,.filters{display:grid;gap:18px}
+#login h2,.bar h2{margin:0}
+#error{color:var(--light);margin-bottom:20px}
+.filters{margin:20px 0}
+.workspace{display:grid;gap:20px}
+#items{max-height:46vh;overflow:auto}
+#items button{display:grid;text-align:left;width:100%;border:var(--edge);margin-bottom:10px;padding:17px;border-radius:12px}
+#items button[aria-current=true]{border-color:var(--light);background:#d4af3715}
+#items span,.call{color:var(--light);font-weight:bold}
+#info h3,#info p{margin:0 0 14px}
+#info p{white-space:pre-line}
+#detail,#items{min-width:0;overflow-wrap:anywhere}
+.call{font-size:21px;display:inline-block;margin-bottom:12px}
+#result{color:var(--light);margin-top:12px}
+@media(min-width:850px){.workspace{grid-template-columns:1fr 1.65fr}#items{max-height:80vh}}

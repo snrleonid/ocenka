@@ -1,0 +1,40 @@
+limit_req_zone $binary_remote_addr zone=ocenka_leads:10m rate=6r/m;
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name DOMAIN_NAME;
+    root /opt/ocenka/public;
+    index index.html;
+    client_max_body_size 16k;
+    server_tokens off;
+    access_log off;
+    gzip on;
+    gzip_min_length 512;
+    gzip_types text/css application/javascript text/javascript image/svg+xml application/json;
+    add_header X-Content-Type-Options nosniff always;
+    add_header Referrer-Policy strict-origin-when-cross-origin always;
+    add_header X-Frame-Options DENY always;
+    add_header Content-Security-Policy "default-src 'self'; base-uri 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'" always;
+
+    location = /api/lead {
+        limit_req zone=ocenka_leads burst=4 nodelay;
+        limit_req_status 429;
+        proxy_pass http://127.0.0.1:8000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_read_timeout 20s;
+    }
+    location ^~ /api/admin/ {
+        proxy_pass http://127.0.0.1:8000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_buffering off;
+        proxy_cache off;
+    }
+    location /api/ { return 404; }
+    location /assets/ { expires 14d; try_files $uri =404; }
+    location / { try_files $uri $uri/ =404; }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Заявки · Независимый оценщик</title>
+<link rel="icon" href="assets/sign.svg"><script src="theme.js"></script>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="admin.css">
+<script defer src="admin.js"></script></head>
+<body>
+<header><div class="wrap bar"><a href="index.html" class="tel"><img width="40" height="40" src="assets/sign.svg" alt=""> На сайт</a><button type="button" id="logout" class="btn outline" hidden>Выйти</button></div></header>
+<main class="wrap block">
+<div id="error" role="alert"></div>
+<form id="login" class="glass region" hidden><p class="eyebrow">Независимый оценщик</p><h2>Вход в панель</h2>
+<label>Ключ администратора<input type="password" name="key" autocomplete="current-password" maxlength="256" required></label>
+<button class="btn gold">Войти</button></form>
+<div id="board" hidden>
+<div class="bar"><h2>Заявки</h2><button class="btn outline" id="refresh">Обновить</button></div>
+<p id="stats" aria-live="polite"></p>
+<div class="fields filters">
+<label>Поиск<input id="search" type="search" placeholder="Номер, клиент, телефон, город или услуга"></label>
+<label>Статус<select id="filter"></select></label></div>
+<div class="workspace">
+<div id="items" aria-label="Список заявок"></div>
+<section class="glass region" id="detail" hidden>
+<div id="info"></div>
+<form id="edit">
+<div class="fields">
+<label>Статус<select id="stage"></select></label>
+<label>Дата выезда<input id="appointment" type="date"></label></div>
+<label>Заметка для специалиста<textarea id="note" rows="3" maxlength="1000"></textarea></label>
+<button class="btn gold">Сохранить</button>
+</form>
+<small id="result" role="status"></small>
+</section>
+</div></div></main></body></html>

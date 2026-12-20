@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Чек-лист обновления · Независимый оценщик</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f1f3f5;color:#18212b;font:16px/1.53 Arial,sans-serif}
+main{width:min(870px,94%);margin:28px auto}
+header,section{padding:clamp(16px,4vw,36px);border-radius:16px;margin-bottom:16px;background:white}
+header{background:#121821;color:#fff}
+h1,h2,p{margin:0 0 12px}
+h1{font-size:clamp(26px,5vw,39px);line-height:1.13}
+h2{font-size:22px;line-height:1.23}
+header strong{color:#edc569;font-size:13px;letter-spacing:1.3px}
+header p{color:#e0e5ec}
+header h1{margin-top:14px}
+label{display:flex;align-items:flex-start;gap:12px;padding:13px 0;border-top:1px solid #e6e9ed;cursor:pointer}
+input{width:21px;height:21px;flex-shrink:0;accent-color:#20744c;margin:2px 0 0}
+input:checked+span{color:#256a4c}
+small{display:block;color:#546476;font-size:14px;margin-top:8px}
+code{font: .93em/1.4 Consolas,monospace;overflow-wrap:anywhere;background:#ebf0f5;padding:1px 3px;border-radius:4px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-block:12px}
+th,td{text-align:left;vertical-align:top;padding:9px 5px;border-bottom:1px solid #e2e7ec;overflow-wrap:anywhere}
+th{background:#f3f5f7}
+th:first-child{width:31%}
+aside{padding:15px;border-left:4px solid #e0b347;background:#fffaed;margin-top:12px}
+a{color:#1f5894}
+ol{padding-left:22px;margin-bottom:0}
+li{margin-block:12px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px}
+progress{accent-color:#e3ba62;height:14px;min-width:120px;flex:1}
+button{color:#151c28;padding:11px 15px;border:none;background:#f5d485;border-radius:8px;font-weight:bold;cursor:pointer}
+@media(max-width:520px){table,tbody,tr,td{display:block}thead{display:none}td:first-child{border:0;padding-bottom:0}td:last-child{padding-top:2px}main{margin:10px auto}}
+@media print{body{background:white;color:black;font-size:11pt}main{width:100%;margin:0}header,section{padding:8px;margin:0;color:black}header strong,header p{color:#18212b}.tools,#save-note{display:none}tr,li,label,aside{break-inside:avoid}h2{break-after:avoid}label{padding:6px 0}#next{break-before:page}}
+</style></head>
+<body><main>
+<header><strong>НЕЗАВИСИМЫЙ ОЦЕНЩИК</strong>
+<h1>Как добавить четыре документа</h1>
+<p>Копии уже входят в ocenka-v3.zip. При установке или переходе со старой версии сначала выполните шаги README.md.</p>
+<div class="tools"><output aria-live="polite"></output><progress value="0" max="10"></progress><button id="print">Печать / PDF</button></div>
+<small id="save-note" style="color:#c7cfd9">Отмечайте выполненные пункты. Отметки хранятся в этом браузере, если доступно локальное хранилище.</small>
+</header>
+<section>
+<h2>1. Перед обновлением</h2>
+<label><input type="checkbox"><span>Убедитесь, что оценщик согласовал размещение ФИО, реквизитов и публичных копий. Сопоставьте подписи на сайте с оригиналами. На сканах видны печати и подписи.</span></label>
+<label><input type="checkbox"><span>Проверьте актуальную запись в <a href="https://sroarmo.ru/reestr" target="_blank" rel="noopener noreferrer">реестре АРМО</a> по ФИО и номеру 947. Свидетельство выдано в 2008 году. Для подтверждения текущего статуса стоит запросить свежую выписку.</span></label>
+<label><input type="checkbox"><span>Скопируйте текущую папку <code>/opt/ocenka/public/</code> на компьютер или в закрытую папку вне корня сайта. Если сайт установлен в другом месте, используйте его каталог <code>public</code>.</span></label>
+<label><input type="checkbox"><span>Сравните свои файлы с обновлением. Сохраните изменения в тарифах, контактах, ссылке MAX, политике и оформлении. Если сайт дорабатывали, перенесите изменения выборочно через сравнение файлов в редакторе.</span></label>
+</section>
+<section>
+<h2>2. Файлы документов</h2>
+<p>Распакуйте ocenka-v3.zip на компьютере. Внутри находится папка <code>ocenka/public</code>. В WinSCP или другом SFTP-клиенте откройте на сервере <code>/opt/ocenka/public/</code>.</p>
+<label><input type="checkbox"><span>Сначала скопируйте папку <code>assets/docs/</code> с четырьмя файлами в <code>public/assets/docs/</code>. Сохраните остальные изображения и шрифты. Оригиналы с паспортными данными и адресом в открытые папки не загружайте.</span></label>
+<table><thead><tr><th>Файл WebP</th><th>Что на карточке</th></tr></thead><tbody>
+<tr><td><code>qualification.webp</code></td><td>Аттестат № 047144-1 по оценке недвижимости. В документе указан срок до 14.03.2028.</td></tr>
+<tr><td><code>sro.webp</code></td><td>Свидетельство № 1472-08 от 21.01.2008. Номер в реестре 947. Строки с паспортными данными скрыты.</td></tr>
+<tr><td><code>insurance.webp</code></td><td>Полис Ингосстраха на 5 000 000 ₽ за период с 15.01.2026 по 14.01.2027. Скрыты паспортные данные, адрес, контакты страхователя, QR-код, страховая премия и реквизиты электронной подписи.</td></tr>
+<tr><td><code>diploma.webp</code></td><td>Диплом о профессиональной переподготовке ПП № 563136 от 20.02.2007. Разворот ориентирован горизонтально.</td></tr>
+</tbody></table>
+<label><input type="checkbox"><span>Проверьте соответствие имён файлов ссылкам в public/index.html. При обновлении всей версии следуйте README.md.</span></label>
+<aside>Если заменяете только фотографии на сайте версии 3, перезапуск сервера не требуется.</aside>
+</section>
+<section>
+<h2>3. После загрузки</h2>
+<label><input type="checkbox"><span>Нажмите Ctrl + F5. На первой странице выберите «Все документы» или добавьте <code>/#credentials</code> к адресу домена. Проверьте четыре карточки, открытие, масштаб, обе стрелки и закрытие на телефоне и компьютере.</span></label>
+<label><input type="checkbox"><span>Откройте изображения по прямым ссылкам и убедитесь, что скрытые данные не видны. Проверьте переход на сайт АРМО. Убедитесь, что ссылок на оригиналы нет.</span></label>
+<label><input type="checkbox"><span>Проверьте цену в калькуляторе, ссылки на мессенджеры и отправку тестовой заявки с собственного номера на работающем сайте. В автономном предпросмотре отправка отключена.</span></label>
+<label><input type="checkbox"><span>Запланируйте проверку нового полиса до 14 января 2027 года и аттестата до 14 марта 2028 года. По истечении указанного срока галерея добавит пометку «Архив» при следующей загрузке страницы.</span></label>
+<h2>При следующей замене</h2>
+<p>Подготовьте копию без закрытых сведений. Дайте ей новое имя, например <code>insurance-2027.webp</code>, и загрузите в <code>assets/docs/</code>. В <code>index.html</code> найдите <code>id="credentials"</code>. Замените имя файла в двух местах карточки, в <code>href</code> и <code>src</code>. Измените номер, сумму, текст периода, размеры изображения и дату <code>data-until</code> в формате ГГГГ-ММ-ДД. Новое имя поможет обойти кэш изображений на 14 дней.</p>
+<p>Откройте новую копию на сайте. После проверки перенесите устаревшие файлы за пределы публичной папки. Автономный HTML останется снимком этой версии.</p>
+</section>
+<section id="next">
+<h2>Что ещё улучшить</h2>
+<ol>
+<li><b>Калькулятор под конкретную задачу.</b> Для дома уточнить площадь и наличие участка, для квартиры — число комнат, для межевания — площадь и вид работ. Показывать расшифровку выезда, бумажной копии и доплат. Сначала согласовать тарифы.</li>
+<li><b>Разделить оценку и кадастр.</b> В заявках на межевание показывать цели «Уточнение границ», «Раздел», «Объединение». Для наследства добавить дату оценки и данные, которые запросил нотариус. Синхронно обновить допустимые цели в FastAPI.</li>
+<li><b>Карточка специалиста.</b> Реальное фото, направления оценки, формат связи, подтверждённый опыт. Для кадастрового инженера подготовить отдельный профиль со своей записью в реестре.</li>
+<li><b>Образец отчёта.</b> Показать 3–4 обезличенные страницы, включая задание, описание объекта и итоговый вывод. Убрать адрес, ФИО клиента, подписи, кадастровый номер и метаданные.</li>
+<li><b>Гид для дистанционного клиента.</b> Дать список нужных ракурсов по типам объекта и пояснить, когда всё же потребуется выезд. После расчёта добавить «Скопировать список документов».</li>
+<li><b>Примеры выполненных работ.</b> Начать с нескольких реальных заказов в Подмосковье. Указать город, задачу, нюанс, срок и результат. Добавить отзывы со ссылками на источники с согласия авторов.</li>
+<li><b>Региональные страницы.</b> Начать со Ступина, Каширы и Домодедова при наличии выездов. Указать условия, сроки и реальные местные примеры. Использовать отдельные тексты для каждого города.</li>
+<li><b>Контроль заявок.</b> Проверять переходы от выбора услуги к расчёту и фактическому приёму заявки. Отдельно следить за ошибками почты и Telegram. Не включать телефоны, адреса и тексты комментариев в аналитику.</li>
+</ol>
+</section>
+</main>
+<script>
+const boxes=Array.from(document.querySelectorAll('input'));
+const progress=document.querySelector('progress'),out=document.querySelector('output');
+const key='ocenka-public-docs-v1';
+function unavailable(){document.querySelector('#save-note').textContent='Отметки доступны до закрытия страницы. Вы можете сохранить заполненный список в PDF.'}
+try{const saved=JSON.parse(localStorage.getItem(key)||'[]');boxes.forEach((b,i)=>b.checked=Boolean(saved[i]))}catch{unavailable()}
+function count(){progress.max=boxes.length;progress.value=boxes.filter(b=>b.checked).length;out.textContent='Готово '+progress.value+' из '+progress.max}
+count();
+document.addEventListener('change',()=>{count();try{localStorage.setItem(key,JSON.stringify(boxes.map(b=>b.checked)))}catch{unavailable()}});
+document.querySelector('#print').onclick=()=>window.print();
+</script></body></html>
